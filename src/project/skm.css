@@ -1,0 +1,94 @@
+body{
+      background-color: black;
+}
+/* .topbar{
+     max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;          
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: nowrap; 
+} */
+.title{
+    /* background-color: rgb(247, 194, 203); */
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    height: 50px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    padding: 15px 10px;
+    /* background-color: rgb(243, 171, 183); */
+    background: linear-gradient( rgb(44, 43, 44) , rgb(13, 13, 13));
+}
+.brand {
+  margin: 10;
+  font-size: 40px;
+  font-weight: bold;
+color: bisque;
+ width: 900px;
+}
+
+input{
+    height: 60px;
+    width: 450px;
+}
+.Contact1{
+    color: rgb(59, 58, 58);
+}
+.Contact{
+  background-color: bisque;
+    text-align: center;
+    margin: 40px auto;
+    padding: 20px;
+    max-width: 600px;
+    border-radius: 8%;
+
+}
+.nav a{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: bisque;
+    font-size: 175%;;
+
+}
+nav :hover{
+     color: rgb(131, 131, 243);
+}
+.about{
+    /* background-color: rgb(247, 194, 203); */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.dzire{
+    color:rgb(222, 219, 219) ;
+}
+.innova{
+    color:rgb(222, 219, 219) ;
+}
+.indica{
+     color:rgb(222, 219, 219) ;
+}
+
+.Home{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 100%;
+    color: rgb(244, 243, 243);
+}
+.Airport{
+   color: blanchedalmond;
+}
+.Cabs{
+  color: blanchedalmond;
+}
+.hour{
+   color: blanchedalmond;
+}
+.driver{
+    color: blanchedalmond;
+}
+ .pics4{
+   color: blanchedalmond;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+ }

@@ -1,0 +1,27 @@
+import Props from './assets/Props'
+function App() {
+  const [count, setCount] = useState(0)
+  const obj ={
+    name:"Keerthi",
+    age:22,
+    email:"keerthi@gmail.com",
+  };
+  return (
+    <>
+      <div>
+        <a href="https://vite.dev" target="_blank">
+          <img src={viteLogo} className="logo" />
+        </a>
+      </div>
+      <div className="button">
+        <button onClick={() => setCount((count) => count + 1)}>
+          count  {count}</button>
+      </div>
+      <Props name ={obj.name}
+           age= {obj.age}
+           email={obj.email}
+      />
+    </>
+  ) 
+}
+export default App;
